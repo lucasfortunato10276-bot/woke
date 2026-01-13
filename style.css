@@ -1,0 +1,236 @@
+*{
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+
+}
+header{
+display: flex;
+
+justify-content: space-between;
+}
+label{
+transform: scale(0);
+
+}
+
+
+
+
+
+
+.im1{
+    width: 100%;
+max-width: 100px;
+
+
+
+}
+.ul1{
+display: inline-flex;
+gap: 40px;
+flex-direction: row;
+margin-top: 2.5rem;
+font-size: 19px;
+list-style: none;
+margin-left: 30rem;
+transition: 0s ease-in-out;
+min-width: 200px;
+}
+.ul1 button{
+padding:10px 30px;
+cursor: pointer;
+border: none;
+border-radius: 0px;
+color: white;
+background-color: blue;
+box-shadow: 0 0 3px black;
+border-radius: 20px;
+}
+li{
+cursor: pointer;
+border: none;
+
+}
+
+
+
+li:hover{
+
+transform: scale(1.1);
+transition:0.7s ease-in-out;
+
+
+}
+
+.s1 button:hover{
+transform: scale(1.1);
+
+}
+
+
+
+
+
+
+
+body{
+display: flex;
+flex-direction: column;
+gap: 120px;
+
+}
+.s1{
+    box-shadow: 0 0 3px black;
+background-color: rgba(97, 107, 109, 0.048);
+min-height: 400px;
+margin-bottom: 20px;
+width: 100%;
+display:flex;
+justify-content: space-between;
+margin-top: -5rem;
+}
+.s1 h1{
+    font-size: 49px;
+padding-top: 3rem;
+margin-left: 2rem;
+line-height: 40px;
+}
+.im2{
+margin-right: 5rem;
+width: 100%;
+max-width: 600px;
+margin-top: 1rem;
+border-radius: 30px;
+padding-bottom: 30px;
+}
+.dvd{
+font-size: 17px;
+margin-top: 1rem;
+margin-left: 2.5rem;
+color:rgba(0, 0, 0, 0.616);
+
+}
+.s1 button{
+margin-top: 2rem;
+margin-left: 2rem;
+padding: 15px ;
+border-radius: 10px;
+background-color: blue;
+color: white;
+border: none;
+padding-bottom: 20px;
+box-shadow: 0 0 5px black;
+}
+.sc1{
+margin-top: -8.7rem;
+background:linear-gradient(to right, rgb(211, 233, 252) , white) ;
+min-height: 350px;
+width: 100%;
+
+}
+.s1 button:hover{
+transform: scale(1.1);
+transition: 0.6s ease-in-out;
+}
+
+@media(max-width:768px){
+    .ul1{
+        margin-left: 5rem;
+    }
+
+
+.s1 button{
+margin-bottom: 10px;
+
+}
+
+
+
+}
+
+
+
+@media(max-width:500px){
+.ul1{
+font-size: 15px;
+margin-left: 7rem;
+position: fixed;
+opacity: 0;
+transition: 0.7s ease-in-out;
+}
+
+
+
+label{
+font-size: 30px;
+margin-right: 1rem;
+margin-top: 1.5rem;
+transition: 0.7s ease-in-out;
+transform: scale(1);
+cursor: pointer;
+}
+
+
+li:hover{
+border: none;
+
+}
+.ul1 button{
+transform: scale(0);
+
+}
+
+.aaa{
+transform: scale(1);
+position:absolute;
+font-size: 17px;
+opacity: 1;
+transition: 0.7s ease-in-out;
+
+}
+
+
+body{
+overflow-x: hidden;
+}
+
+.im2{transform: scale(0);}
+
+
+
+
+.s1{
+background: url(667790-trabalho-em-equipe-e-imagem-de-construcao-de-equipe-com-pessoas-e-engrenagens-vetor.jpg);
+}
+.dvd{
+color: rgb(0, 0, 0);
+font-weight: bold;
+}
+
+.s1 h1{
+color: rgba(0, 0, 0, 0.884);
+
+
+}
+
+
+
+
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
